@@ -1,0 +1,25 @@
+{
+  "id": "keybind-manager",
+  "name": "Keybind Manager",
+  "version": "1.0.0",
+  "minNoctaliaVersion": "4.0.0",
+  "author": "小妲己",
+  "license": "MIT",
+  "repository": "",
+  "description": "可视化管理 niri/Hyprland 快捷键，支持搜索、分类、编辑、冲突检测",
+  "entryPoints": {
+    "panel": "Panel.qml",
+    "barWidget": "BarWidget.qml",
+    "settings": "Settings.qml"
+  },
+  "dependencies": {
+    "plugins": []
+  },
+  "metadata": {
+    "defaultSettings": {
+      "compositor": "auto",
+      "configPath": "",
+      "showCategories": true
+    }
+  }
+}
